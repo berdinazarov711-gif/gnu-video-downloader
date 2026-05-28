@@ -1,0 +1,21 @@
+Package: gnu-video-downloader
+Version: 1.0.0
+Architecture: all
+Maintainer: Berdi Nazarov <berdinazarov711@gmail.com>
+Homepage: https://github.com/berdinazarov711-gif/gnu-video-downloader
+Vcs-Git: https://github.com/berdinazarov711-gif/gnu-video-downloader.git
+Depends: python3 (>= 3.8), python3-pyqt5, ffmpeg
+Suggests: yt-dlp
+Section: video
+Priority: optional
+Description: Free & Open Source Video Downloader
+ GNU Video Downloader is a simple, modern GUI application for downloading
+ videos from YouTube, Instagram, TikTok, and many other websites.
+ .
+ Features:
+  - Download from 1000+ video websites
+  - Multiple format and quality options
+  - Beautiful PyQt5 interface
+  - Support for playlists
+  - Fast and lightweight
+  - GPL 3.0 Open Source License

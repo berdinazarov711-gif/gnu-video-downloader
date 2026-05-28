@@ -1,0 +1,10 @@
+gnu-video-downloader (1.0.0) unstable; urgency=medium
+
+  * Initial release
+  * Full GUI with PyQt5
+  * yt-dlp integration
+  * Support for multiple formats and qualities
+  * Playlist support
+  * GPL 3.0 License
+
+ -- Berdi Nazarov <berdinazarov711@gmail.com>  Thu, 28 May 2026 07:14:00 +0000
